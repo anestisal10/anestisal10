@@ -1,8 +1,8 @@
 # Hi, I'm Anestis 👋
 
-**AI / ML Engineer in the making — final-semester Electrical & Computer Engineering student at the University of Thessaly.**
+**Aspiring AI / ML Engineer and an Electrical & Computer Engineering graduate.**
 
-I work at the intersection of *understanding* models and *shipping* them: mechanistic interpretability and model compression on the research side, agents and applied ML systems on the engineering side. My background is ECE fundamentals — signal processing, linear algebra, control theory — and I like finding the non-obvious places where they connect to modern deep learning.
+I like to work at the intersection of *understanding* models and *shipping* them: mechanistic interpretability and model compression on the research side, agents and applied ML systems on the engineering side.
 
 ---
 
@@ -36,7 +36,6 @@ I work at the intersection of *understanding* models and *shipping* them: mechan
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi) ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git) ![SQLite](https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite) ![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux)
 
-*Also working with **TransformerLens** and **Google ADK**. Interested in LLM internals, interpretability, model compression, agents, the tokenizer landscape, and inference & fine-tuning over training-from-scratch.*
 
 ---
 
